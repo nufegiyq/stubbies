@@ -1,0 +1,6 @@
+id: stubbies
+name: Stubbies
+main: stubbies.StubbiesExtension
+api: 2.11.0
+version: 0.3.0
+authors: [nufegiyq]
