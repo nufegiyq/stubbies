@@ -1,0 +1,14 @@
+name: Stubbies
+version: 0.3.0
+main: stubbies.StubbiesPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot]
+description: Short, squat creepers, with a coat of their own in 16 kinds of biome. They behave exactly like the game's own (beta)
+commands:
+  stubbies:
+    description: Bring a stubby creeper
+    usage: /stubbies [come [look] | crowd 1-30 [look] | show | stay | walk | remove | natural on|off | pack]
+    permission: stubbies.admin
+permissions:
+  stubbies.admin:
+    default: op

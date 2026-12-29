@@ -1,0 +1,9 @@
+# true: some of the creepers that spawn by themselves are stubby, in the coat of the biome they are in (green where there is none). Same as: stubbies natural on
+natural: true
+# How many of them: 0.25 is one in four.
+chance: 0.25
+
+# Where Java players download the look (stubbies-java.zip). Empty: they see ordinary creepers.
+# This is the file from the same release as the plugin. If you host your own, it must be exactly the one the plugin was built with. "local" only works for someone playing on the same computer as the server.
+# After changing it, type: stubbies pack
+java-pack-url: "https://github.com/nufegiyq/stubbies/releases/download/v0.3.0-beta/stubbies-java.zip"
